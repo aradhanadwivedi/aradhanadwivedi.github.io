@@ -21,9 +21,12 @@ h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:500}
 @media (max-width:640px){
   h1{font-size:38px!important}
   h2{font-size:31px!important}
-  blockquote p:first-child{font-size:29px!important}
+  blockquote p:first-child{font-size:25px!important}
   .wrap{padding-left:20px!important;padding-right:20px!important}
   .legal h1{font-size:30px!important}
+  .quote-br{display:none}
+  .quote-candle{width:26px!important;height:42px!important}
+  .hero-photo{flex-basis:300px!important;max-width:300px!important}
 }
 
 /* Legal pages */
