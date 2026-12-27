@@ -1,0 +1,38 @@
+@font-face{font-family:Fraunces;font-style:normal;font-weight:400;font-display:swap;src:url(fonts/fraunces-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Fraunces;font-style:normal;font-weight:500;font-display:swap;src:url(fonts/fraunces-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Fraunces;font-style:normal;font-weight:600;font-display:swap;src:url(fonts/fraunces-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Fraunces;font-style:italic;font-weight:400;font-display:swap;src:url(fonts/fraunces-latin-400-italic.woff2) format("woff2")}
+@font-face{font-family:Fraunces;font-style:italic;font-weight:500;font-display:swap;src:url(fonts/fraunces-latin-500-italic.woff2) format("woff2")}
+@font-face{font-family:Inter;font-style:normal;font-weight:400;font-display:swap;src:url(fonts/inter-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Inter;font-style:normal;font-weight:500;font-display:swap;src:url(fonts/inter-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Inter;font-style:normal;font-weight:600;font-display:swap;src:url(fonts/inter-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Inter;font-style:italic;font-weight:400;font-display:swap;src:url(fonts/inter-latin-400-italic.woff2) format("woff2")}
+
+html{scroll-behavior:smooth}
+body{margin:0;background:#FBF7F0}
+a{color:#8F5409}
+a:hover{color:#6B3F06}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:500}
+@keyframes twinkle{0%,100%{opacity:.16;transform:scale(.8)}50%{opacity:.55;transform:scale(1.35)}}
+.spot{transform-box:fill-box;transform-origin:center;animation:twinkle 3.4s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.spot{animation:none}}
+
+/* Phones and small tablets */
+@media (max-width:640px){
+  h1{font-size:38px!important}
+  h2{font-size:31px!important}
+  blockquote p:first-child{font-size:29px!important}
+  .wrap{padding-left:20px!important;padding-right:20px!important}
+  .legal h1{font-size:30px!important}
+}
+
+/* Legal pages */
+.legal{overflow-wrap:break-word;hyphens:auto;font-family:Inter,system-ui,sans-serif;color:#2A1820;line-height:1.65;max-width:760px;margin:0 auto;padding:40px 24px 80px}
+.legal .back{display:inline-flex;align-items:center;min-height:44px;font-size:15px;text-decoration:none}
+.legal h1{font-size:40px;line-height:1.15;margin:24px 0 8px}
+.legal h2{font-size:24px;line-height:1.25;margin:40px 0 8px}
+.legal h3{font-size:18px;margin:24px 0 4px}
+.legal p,.legal li{font-size:16px;color:#3D2A31}
+.legal .note{background:#F3EADB;border-radius:12px;padding:16px 20px;font-size:15px;color:#3D2A31}
+.legal address{font-style:normal}
+.legal footer{margin-top:56px;padding-top:20px;border-top:1px solid #E3D3B8;font-size:14px;color:#6A535B}
